@@ -3,8 +3,6 @@
 **Four AI agents that work together to plan a complete trip from one sentence.**
 Ask for *"a 7-day Japan trip with flights, hotels and sightseeing under ₹2 lakh"* and get a full plan.
 
-![App screenshot](docs/screenshot.png)
-
 ---
 
 ## How it works
